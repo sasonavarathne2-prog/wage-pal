@@ -26,7 +26,7 @@ Nothing is sent to us.</p>
 <li><strong>Bill photos</strong> (camera or gallery) are read on your phone by Google ML Kit text recognition, which works
 offline. The photo is not uploaded or kept; a camera photo is deleted after reading.</li>
 <li><strong>Bank and card messages</strong> that you paste or share to Wage Pal are read on your phone. Only what you confirm
-(amount, date, a short name such as the shop, and whether it is money in, money out or an upcoming payment) is
+(amount, date, a short name such as the shop or the sender, and whether it is money in, money out or an upcoming payment) is
 saved. The message text itself is not saved or sent. Wage Pal never reads your messages by itself; it has no SMS permission.</li>
 </ul>
 
@@ -44,7 +44,7 @@ saved. The message text itself is not saved or sent. Wage Pal never reads your m
 app version and a random installation ID. It contains no money data. Crashlytics keeps reports for 90 days.</p>
 
 <h2>5. What we do not do</h2>
-<p>No advertising, no analytics tracking, no selling or sharing of your data with anyone except the service providers named above,
+<p>No advertising, no usage analytics (only the crash reports in section 4), no selling or sharing of your data with anyone except the service providers named above,
 who process it only to run Wage Pal.</p>
 
 <h2>6. Keeping and deleting your data</h2>
@@ -75,7 +75,7 @@ Google 휴대폰 백업에 포함되지 <strong>않습니다</strong>. 저희에
 <h3>2. 청구서 사진과 은행 문자</h3>
 <ul>
 <li><strong>청구서 사진</strong>(카메라·갤러리)은 오프라인으로 작동하는 Google ML Kit 문자 인식으로 휴대폰 안에서 읽습니다. 사진은 업로드하거나 보관하지 않으며, 카메라로 찍은 사진은 읽은 뒤 삭제합니다.</li>
-<li>붙여 넣거나 공유한 <strong>은행·카드 문자</strong>는 휴대폰 안에서 읽습니다. 사용자가 확인한 내용(금액, 날짜, 가게 이름 같은 짧은 이름, 들어온 돈·나간 돈·예정된 결제 구분)만 저장하며, 문자 원문은 저장하거나 전송하지 않습니다. 앱은 문자를 스스로 읽지 않으며 문자(SMS) 권한이 없습니다.</li>
+<li>붙여 넣거나 공유한 <strong>은행·카드 문자</strong>는 휴대폰 안에서 읽습니다. 사용자가 확인한 내용(금액, 날짜, 가게나 보낸 사람 이름 같은 짧은 이름, 들어온 돈·나간 돈·예정된 결제 구분)만 저장하며, 문자 원문은 저장하거나 전송하지 않습니다. 앱은 문자를 스스로 읽지 않으며 문자(SMS) 권한이 없습니다.</li>
 </ul>
 
 <h3>3. 계정 사용 시(선택)</h3>
@@ -91,7 +91,7 @@ Google 휴대폰 백업에 포함되지 <strong>않습니다</strong>. 저희에
 <p>앱이 비정상 종료되면 Firebase Crashlytics(Google LLC)로 오류 보고서(오류 내용, 휴대폰 모델, Android 버전, 앱 버전, 무작위 설치 ID)가 전송됩니다. 돈에 관한 정보는 포함되지 않으며, 보고서는 90일간 보관됩니다.</p>
 
 <h3>5. 하지 않는 일</h3>
-<p>광고, 분석 추적, 개인정보 판매를 하지 않으며, 위에 적힌 서비스 제공자가 Wage Pal 운영을 위해 처리하는 경우 외에는 누구와도 공유하지 않습니다.</p>
+<p>광고와 사용 분석(4항의 오류 보고 제외), 개인정보 판매를 하지 않으며, 위에 적힌 서비스 제공자가 Wage Pal 운영을 위해 처리하는 경우 외에는 누구와도 공유하지 않습니다.</p>
 
 <h3>6. 보관 기간과 삭제</h3>
 <p>정보는 사용자가 삭제할 때까지 보관합니다. 앱의 <strong>설정 → 계정 → 계정 삭제</strong>로 Firebase 계정과 서버의 모든 정보를 삭제할 수 있으며,
